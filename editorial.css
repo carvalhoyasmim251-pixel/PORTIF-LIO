@@ -655,6 +655,143 @@ a {
   outline-offset: 4px;
 }
 
+.audiovisual {
+  background: var(--paper);
+}
+
+.audiovisual .section-heading {
+  margin-bottom: clamp(44px, 7vw, 96px);
+}
+
+.audiovisual-list {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--ink);
+}
+
+.audiovisual-project {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(280px, .85fr);
+  align-items: start;
+  gap: clamp(28px, 5vw, 72px);
+  padding: clamp(48px, 7vw, 92px) 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.audiovisual-project--reverse {
+  grid-template-columns: minmax(280px, .85fr) minmax(0, 1.15fr);
+}
+
+.audiovisual-project--reverse .project-media {
+  grid-column: 2;
+}
+
+.audiovisual-project--reverse .project-copy {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.project-media {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--ink);
+  background: var(--ink);
+}
+
+.project-media video {
+  display: block;
+  width: 100%;
+  max-height: 620px;
+  aspect-ratio: 16 / 10;
+  background: var(--ink);
+  object-fit: contain;
+}
+
+.project-media--placeholder {
+  display: grid;
+  min-height: clamp(300px, 42vw, 520px);
+  place-items: center;
+  border-style: dashed;
+  background:
+    linear-gradient(rgba(243, 233, 154, .34), rgba(243, 233, 154, .34)),
+    var(--white);
+}
+
+.project-media--placeholder span {
+  font-family: "Expletus Sans", sans-serif;
+  font-size: .68rem;
+  font-weight: 600;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.project-copy {
+  min-width: 0;
+}
+
+.project-meta {
+  margin: 0 0 14px;
+  color: #777164;
+  font-family: "Expletus Sans", sans-serif;
+  font-size: .68rem;
+  font-weight: 600;
+  letter-spacing: .1em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.project-copy h3 {
+  max-width: 680px;
+  margin: 0 0 24px;
+  font-family: "Plaster", system-ui;
+  font-size: clamp(2rem, 3.6vw, 4rem);
+  font-weight: 400;
+  letter-spacing: -.02em;
+  line-height: 1.05;
+}
+
+.project-copy > p:not(.project-meta) {
+  margin: 0 0 1em;
+  font-size: clamp(.92rem, 1vw, 1.02rem);
+  line-height: 1.72;
+}
+
+.project-participation {
+  margin-top: 28px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+
+.participation-title {
+  margin: 0 0 10px;
+  font-family: "Expletus Sans", sans-serif;
+  font-size: .68rem;
+  font-weight: 600;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+.project-participation ul {
+  display: grid;
+  gap: 7px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.project-participation li {
+  position: relative;
+  padding-left: 15px;
+  font-size: .86rem;
+  line-height: 1.45;
+}
+
+.project-participation li::before {
+  position: absolute;
+  left: 0;
+  content: "—";
+}
+
 @media (max-width: 900px) {
   .hero {
     grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
